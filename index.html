@@ -1,0 +1,16 @@
+<html>
+	<div>
+	<h1> Control Center Input </h1>
+	<button type = "button"></button>
+	</div>
+</html>
+<script>
+	function getLocalStream()
+	{
+		navigator.mediaDevices
+			.getUserMedia({video: false, audio: true})
+			.then((stream) => {
+				window.localStream = stream;
+			})
+	}
+</script>
